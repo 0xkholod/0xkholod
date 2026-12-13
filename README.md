@@ -27,11 +27,11 @@
 
 ## `credentials`
 
-<!-- Match the visible badge heights. The HTB artwork includes a separate outer text ring. -->
+<!-- Balance the visible artwork: HTB has an outer text ring, while OSCP+ has a dark rim. -->
 <p align="center">
   <a href="https://credentials.offsec.com/b2e2dd0e-c959-4a4b-a31c-b9025c6c69a9"><img src="assets/credentials/offsec-oscp-badge.png" alt="OffSec Certified Professional (OSCP) — verified credential" width="14.61%" align="middle" /></a>
   &nbsp;&nbsp;
-  <a href="https://credentials.offsec.com/180f0762-c3ad-444d-b65d-dcfcc0845937"><img src="assets/credentials/offsec-oscp-plus-badge.png" alt="OffSec Certified Professional+ (OSCP+) — verified credential" width="14.38%" align="middle" /></a>
+  <a href="https://credentials.offsec.com/180f0762-c3ad-444d-b65d-dcfcc0845937"><img src="assets/credentials/offsec-oscp-plus-badge.png" alt="OffSec Certified Professional+ (OSCP+) — verified credential" width="15.2%" align="middle" /></a>
   &nbsp;&nbsp;
   <a href="https://www.credly.com/badges/1bacf91c-938a-4d0c-84ad-382d27bd2365/public_url"><img src="https://images.credly.com/images/e63aa507-b974-4e67-bae6-1e425f6e2a99/image.png" alt="HTB Certified Penetration Testing Specialist — verified credential" width="17.86%" align="middle" /></a>
   &nbsp;&nbsp;
